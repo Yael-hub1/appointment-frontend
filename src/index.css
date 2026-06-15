@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+/* הגדרת פלטת הצבעים המותאמת אישית לגרסה 4 */
+@theme {
+  --color-primary-deep: #1E3A8A;
+  --color-primary-royal: #2563EB;
+  --color-secondary-green: #10B981;
+  --color-bg-clean: #F9FAFB;
+  --color-customText-main: #111827;
+  --color-customText-sub: #6B7280;
+  --font-sans: 'Rubik', 'Assistant', sans-serif;
+}
+
+body {
+  background-color: var(--color-bg-clean);
+  color: var(--color-customText-main);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  direction: rtl;
+}
